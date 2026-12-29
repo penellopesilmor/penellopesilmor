@@ -1,14 +1,11 @@
 ## Hello! Olá! 👋
 
-I'm Penéllope, a brazilian computer science student. I'm current working on educational tools (no digital circus here), learning about new programm languages and studying for college.
+I'm Penéllope, a brazilian computer science student. I'm current working on educational tools (no digital circus here) and learning about new programm languages.
 
 ## 📚 Education
 - Programmin logic with Python (AlfaHelix)
 - Introdution to computer science (MIT Open Courses)
 - IA tools and ethic (SCTEC)
-
-## 🇧🇷 Comunication
-I'm a portuguese speaker, but a lot of my projects are in English. I also speak a bit of german, but english is the language that I really use to study and work.
 
 ## Fun fact 🎀
 When Im not coding, I like to do crafts.
